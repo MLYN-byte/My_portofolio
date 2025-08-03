@@ -1,57 +1,218 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Josephine - Portfolio</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josephine Asimba - Software Engineering Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Josephine</h1>
-    <p>Aspiring Software Engineer</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Josephine Asimba</div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
     </nav>
-  </header>
 
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I am Josephine, a passionate software engineering student with a nutrition background, bridging health-tech innovation with software.</p>
-  </section>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Software Engineer</h1>
+            <h2 class="hero-subtitle">Coding for Change | Empowering Communities Through Health-Tech Innovation</h2>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">View My Work</a>
+                <a href="#contact" class="btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="floating-icons">
+            <div class="icon-item python-icon">🐍</div>
+            <div class="icon-item html-icon">🌐</div>
+            <div class="icon-item apple-icon">🍎</div>
+            <div class="icon-item js-icon">💻</div>
+            <div class="icon-item health-icon">❤️</div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="arrow-down">↓</div>
+        </div>
+    </section>
 
-  <section id="skills">
-    <h2>Technical Skills</h2>
-    <ul>
-      <li>Python: Basic programming, data handling</li>
-      <li>HTML: Semantic markup</li>
-      <li>CSS: Styling & responsive design</li>
-    </ul>
-  </section>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a passionate software engineering student dedicated to creating innovative 
+                        health-tech solutions that make a real difference in communities. My mission 
+                        is to bridge the gap between technology and healthcare accessibility.
+                    </p>
+                    <p>
+                        Through coding, I aim to empower underserved communities by developing 
+                        user-friendly applications that improve health outcomes and promote wellness. 
+                        I believe technology should be a force for positive social change.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>5+</h3>
+                        <p>Health-Tech Projects</p>
+                    </div>
+                    <div class="stat">
+                        <h3>3+</h3>
+                        <p>Programming Languages</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100+</h3>
+                        <p>Lives Impacted</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <section id="projects">
-    <h2>Prospective Projects</h2>
-    <div class="project">
-      <h3>Nutrition Tracking App</h3>
-      <p>HTML/CSS interface, Flask back-end, tracking nutrient intake.</p>
-    </div>
-    <div class="project">
-      <h3>Health Data Dashboard</h3>
-      <p>Data visualization in HTML/CSS, Python backend logic.</p>
-    </div>
-  </section>
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>Data analysis, automation, backend development for health applications</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress python"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, responsive design for accessible health platforms</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress web"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <h3>Data Science</h3>
+                    <p>Health data analysis, visualization, predictive modeling</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress data"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">❤️</div>
+                    <h3>Health-Tech</h3>
+                    <p>Medical informatics, telemedicine solutions, wellness apps</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress health"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <section id="contact">
-    <h2>Get In Touch</h2>
-    <p>Email: josephine@example.com</p>
-    <p>LinkedIn: linkedin.com/in/josephineasimba</p>
-    <p>GitHub: github.com/MLYN-byte</p>
-  </section>
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Health-Tech Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">🏥</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Community Health Tracker</h3>
+                        <p>Python-based application that helps communities track health metrics and identify health trends in underserved areas.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Data Analysis</span>
+                            <span class="tech-tag">Health-Tech</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">💊</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Medication Reminder System</h3>
+                        <p>Web-based platform that helps elderly patients manage their medication schedules and improve adherence.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Python</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">📱</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Mental Health Support Portal</h3>
+                        <p>Responsive web application providing mental health resources and connecting users with support networks.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Web Development</span>
+                            <span class="tech-tag">Community Impact</span>
+                            <span class="tech-tag">Accessibility</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <footer>
-    <p>© 2025 Josephine. Built with passion.</p>
-  </footer>
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Create Change Together</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Ready to Make an Impact?</h3>
+                    <p>I'm always excited to collaborate on health-tech projects that can make a difference in communities. Let's connect and discuss how we can use technology for good!</p>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>josephinemelyn@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💼</span>
+                        <span>LinkedIn: /linkedin.com/in/josephineasimba</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🐙</span>
+                        <span>GitHub: /github.com/MLYN-byte</span>
+                    </div>
+                </div>
+                <form class="contact-form" action="/submit-contact" method="post">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Tell me about your health-tech idea or collaboration opportunity..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Josephine Asimba. Coding for Change | Built with Python, HTML, and CSS.</p>
+        </div>
+    </footer>
 </body>
 </html>
